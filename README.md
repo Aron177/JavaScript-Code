@@ -1,2 +1,5 @@
 # JavaScript-Code
-code repo for javascript series from chai and code
+code repo for avascript series from chai and code
+
+code changes --
+git githubb
